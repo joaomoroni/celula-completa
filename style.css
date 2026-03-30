@@ -1,0 +1,112 @@
+:root {
+  --cor-principal: #836FFF;
+}
+
+
+
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  outline: none;
+  border: none;
+  text-decoration: none;
+  text-decoration: rgb(0, 0, 0);
+
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+
+
+
+.conteinerP {
+  margin: 0;
+  min-height: 100vh;
+  background-color: LightBlue;
+  display: flex;
+  justify-content: center;
+}
+
+
+
+h1 {
+  justify-content: center;
+  margin-top: 80px;
+  animation: flutuar;
+  text-transform: capitalize;
+
+}
+img {
+  animation: flutuar;
+}
+
+
+span {
+  font-size: 1rem;
+}
+
+h2 {
+  text-transform: capitalize;
+}
+
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 99;
+  opacity: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem 0;
+  margin: 0 auto;
+
+}
+
+.navBar nav a {
+  color: white;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  transition: all 1s ease;
+
+}
+
+
+.navBar nav a:hover {
+  font-size: 20px;
+  background-color: #0000FF;
+  color: #1509c4;
+  transition: 1s ease;
+}
+
+
+.sectionPrincipal {
+
+  padding-top: 80px;
+  font-size: 20px;
+  justify-content: center;
+}
+
+
+.tituloPrincipal {
+  display: flex;
+  align-items: center;
+}
+
+h2 {
+  justify-content: center;
+}
+
+strong {
+  color: 	#FF0000;
+}
+
+.ola1 {
+  text-decoration: underline;
+}
